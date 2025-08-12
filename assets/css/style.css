@@ -1,0 +1,328 @@
+/*
+  | Breakpoint        | Class infix | Dimensions |
+  | ----------------- | ----------- | ---------- |
+  | Extra small       | None        | <576px     |
+  | Small             | sm          | ≥576px     |
+  | Medium            | md          | ≥768px     |
+  | Large             | lg          | ≥992px     |
+  | Extra large       | xl          | ≥1200px    |
+  | Extra extra large | xxl         | ≥1400px    |
+*/
+
+:root {
+  --base-size: calc(0.7rem + 0.4vw);
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --base-size: 1rem;
+  }
+}
+
+html {
+  font-size: var(--base-size);
+}
+
+/* width container primary */
+.wc-primary {
+  width: clamp(75%, calc(95% - 10vw), 95%);
+}
+
+.icon-responsive {
+  width: 10vw;
+  height: auto;
+  max-width: 48px;
+  min-width: 24px;
+  margin-bottom: 0.8rem;
+}
+
+.navbar-icon-responsive {
+  width: 32px;
+  height: auto;
+  margin: 0.4rem 0;
+}
+
+@media (min-width: 576px) {
+  .navbar-icon-responsive {
+    width: 36px;
+  }
+}
+
+@media (min-width: 992px) {
+  .navbar-icon-responsive {
+    width: 40px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .navbar-icon-responsive {
+    width: 44px;
+  }
+}
+
+/* font style title responsive */
+.title-responsive {
+  font-weight: 200;
+  line-height: 1.2;
+  font-size: calc(var(--base-size) * 2.5);
+  margin-bottom: clamp(0.2rem, 0.9vw, 0.5rem);
+}
+
+@media (min-width: 576px) {
+  .title-responsive {
+    font-weight: 300;
+  }
+}
+
+@media (min-width: 768px) {
+  .title-responsive {
+    font-weight: 400;
+  }
+}
+
+@media (min-width: 992px) {
+  .title-responsive {
+    font-weight: 500;
+  }
+}
+
+@media (min-width: 1200px) {
+  .title-responsive {
+    font-weight: 600;
+  }
+}
+
+.text-shadow {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.subtitle-responsive {
+  font-size: calc(var(--base-size) * 1.3);
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+}
+
+.div-login-responsive {
+  padding: clamp(0rem, 2vw, 1.5rem);
+  max-width: 500px;
+}
+
+.no-hover:hover {
+  cursor: default;
+}
+
+.calltoaction-primary {
+  font-size: calc(var(--base-size) * 1.4);
+  font-weight: 600;
+  margin-top: clamp(0.8rem, 1.2vw, 1.5rem);
+  margin-bottom: clamp(0.2rem, 0.7vw, 0.5rem);
+  margin-left: clamp(0.5rem, 1vw, 1rem);
+  margin-right: clamp(0.5rem, 1vw, 1rem);
+}
+
+.calltoaction-secondary {
+  font-size: calc(var(--base-size) * 1.1);
+  margin-bottom: clamp(0.8rem, 1.5vw, 2rem);
+  margin-left: clamp(0.5rem, 1vw, 1rem);
+  margin-right: clamp(0.5rem, 1vw, 1rem);
+}
+
+.form-label {
+  font-size: calc(var(--base-size));
+  font-weight: bold;
+  margin-bottom: clamp(0.2rem, 0.8vw, 0.4rem);
+}
+
+.mb-field-form {
+  margin-bottom: clamp(0.3rem, 1vw, 0.7rem);
+}
+
+.mb-last-field-form {
+  margin-bottom: clamp(1rem, 1.7vw, 1.5rem);
+}
+
+.alert-responsive {
+  font-size: calc(var(--base-size) * 1.1);
+  padding-top: clamp(0.2rem, 0.9vw, 0.4rem);
+  padding-bottom: clamp(0.2rem, 0.9vw, 0.4rem);
+  margin-bottom: clamp(0.2rem, 0.9vw, 0.5rem);
+}
+
+.padding-top-navbar {
+  padding-top: 4rem;
+}
+
+@media (min-width: 576px) {
+  .padding-top-navbar {
+    padding-top: 4.4rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .padding-top-navbar {
+    padding-top: 5.2rem;
+  }
+}
+
+@media (min-width: 1400px) {
+  .padding-top-navbar {
+    padding-top: 6.7rem;
+  }
+}
+
+.title-navbar-responsive {
+  font-weight: bold;
+  line-height: 1;
+  font-size: calc(var(--base-size) * 2);
+  margin-bottom: 0.1rem;
+}
+
+.subtitle-navbar-responsive {
+  font-size: calc(var(--base-size) * 1.1);
+  margin-bottom: 0;
+}
+
+.title-smartphone-responsive {
+  font-weight: bold;
+  line-height: 1.1;
+  font-size: calc(var(--base-size) * 2);
+  margin-bottom: 0.25rem;
+}
+
+.subtitle-smartphone-responsive {
+  font-size: calc(var(--base-size) * 1.4);
+  margin-bottom: 0.8rem;
+}
+
+.btn-outline-light {
+  border-color: #ced4da;
+}
+
+.btn-user {
+  font-size: 1.5rem;
+  font-weight: bold;
+  width: 3.2rem;
+  height: 3.2rem;
+  border-radius: 50%;
+  border: 1.5px solid;
+}
+
+.offcanvas a {
+  color: #f1f1f1;
+}
+
+.font-size-recap-group {
+  font-size: 1.1rem;
+}
+
+.font-size-recap-group i {
+  margin-right: 0.5rem;
+}
+
+.font-size-text {
+  font-size: 1rem;
+}
+
+.card-custom {
+  min-height: 100%;
+  transition: all 0.3s ease;
+}
+
+.card-custom .badge {
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+@media (min-width: 768px) {
+  .card-custom {
+    height: 100%;
+  }
+}
+
+.mb-responsive {
+  margin-bottom: 1.3rem;
+}
+
+@media (min-width: 992px) {
+  .mb-responsive {
+    margin-bottom: 1.7rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .mb-responsive {
+    margin-bottom: 2rem;
+  }
+}
+
+@media (min-width: 1400px) {
+  .mb-responsive {
+    margin-bottom: 2.3rem;
+  }
+}
+
+.container-max {
+  max-width: 960px;
+}
+
+/* Cambia colore/visibilità dell’icona calendario nei WebKit browsers */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  /* Inverte il bianco in nero; regola brightness/saturate a piacere */
+  filter: invert(1) brightness(0.8) saturate(2);
+  margin-right: 0.5rem;
+}
+
+/* Per i browser basati su Gecko (Firefox), non tutte le proprietà sono supportate,
+   forziamo un contrasto di sfondo */
+input[type="date"] {
+  background-color: #fff; /* bianco */
+  color: #000; /* testo nero */
+}
+
+input[type="date"] {
+  /* forza sempre Flatpickr anche sui browser mobile */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.modal-width {
+  max-width: 300px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Scroll orizzontale su mobile */
+.schedule-container {
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.slot {
+  padding: 0.5rem 0.25rem;
+  text-align: center;
+  font-size: 0.75rem;
+  cursor: pointer;
+  border-radius: 0.25rem;
+  transition: transform 0.1s;
+}
+.slot.free {
+  background-color: #d1e7dd;
+}
+.slot.booked {
+  background-color: #f8d7da;
+  cursor: not-allowed;
+}
+.slot.selected {
+  background-color: #0d6efd;
+  color: #fff;
+}
+.slot:hover.free {
+  transform: scale(1.05);
+}
+
+.room-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}

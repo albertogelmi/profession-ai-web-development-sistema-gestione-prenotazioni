@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Login | WorkSphere Solutions</title>
+    <meta name="description"
+        content="WorkSphere Solutions — Sistema di Gestione Prenotazioni Sale Riunioni. Accedi o registrati per gestire le tue prenotazioni in modo semplice e sicuro.">
+    <meta name="keywords" content="prenotazioni, sale riunioni, login, registrazione, gestione, WorkSphere Solutions">
+    <meta name="author" content="WorkSphere Solutions">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#212529">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.worksphere-solutions.com">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:site_name" content="WorkSphere Solutions">
+    <meta property="og:url" content="https://www.worksphere-solutions.com">
+    <meta property="og:title" content="Login — WorkSphere Solutions">
+    <meta property="og:description" content="Accedi o registrati per gestire le tue prenotazioni delle sale riunioni.">
+    <meta property="og:image" content="https://www.worksphere-solutions.com/assets/img/logo.jpg">
+    <meta property="og:image:alt" content="Logo WorkSphere Solutions">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Login — WorkSphere Solutions">
+    <meta name="twitter:description" content="Accedi o registrati per gestire le tue prenotazioni delle sale riunioni.">
+    <meta name="twitter:image" content="https://www.worksphere-solutions.com/assets/img/logo.jpg">
+
+    <!-- Dati strutturati JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "WorkSphere Solutions",
+      "url": "https://www.worksphere-solutions.com",
+      "description": "Sistema di Gestione Prenotazioni Sale Riunioni. Accedi o registrati per gestire le tue prenotazioni.",
+      "inLanguage": "it",
+      "author": {
+        "@type": "Organization",
+        "name": "WorkSphere Solutions"
+      },
+      "publisher": {
+          "@type": "Organization",
+          "name": "WorkSphere Solutions"
+      }
+    }
+    </script>
+
+    <!-- Fonts & Styles -->
+    <link rel="stylesheet" href="./assets/css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body data-bs-theme="dark" class="min-vh-100 d-flex flex-column justify-content-center align-items-center">
+    <main class="text-center wc-primary pt-3 pb-3" aria-label="WorkSphere Solutions Login-Signup Page">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" role="img" aria-label="Icona WorkSphere Solutions"
+            class="bi bi-buildings-fill text-primary icon-responsive" viewBox="0 0 16 16">
+            <path
+                d="M15 .5a.5.5 0 0 0-.724-.447l-8 4A.5.5 0 0 0 6 4.5v3.14L.342 9.526A.5.5 0 0 0 0 10v5.5a.5.5 0 0 0 .5.5h9a.5.5 0 0 0 .5-.5V14h1v1.5a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5zM2 11h1v1H2zm2 0h1v1H4zm-1 2v1H2v-1zm1 0h1v1H4zm9-10v1h-1V3zM8 5h1v1H8zm1 2v1H8V7zM8 9h1v1H8zm2 0h1v1h-1zm-1 2v1H8v-1zm1 0h1v1h-1zm3-2v1h-1V9zm-1 2h1v1h-1zm-2-4h1v1h-1zm3 0v1h-1V7zm-2-2v1h-1V5zm1 0h1v1h-1z" />
+        </svg>
+
+        <h1 class="title-responsive text-light text-shadow">WorkSphere Solutions</h1>
+        <p class="subtitle-responsive text-secondary-emphasis">Sistema di Gestione Prenotazioni Sale Riunioni</p>
+
+        <div id="login-div" class="card text-bg-light div-login-responsive shadow-lg mx-auto" data-bs-theme="light">
+
+        </div>
+
+        <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true"
+            data-bs-backdrop="static" data-bs-keyboard="false">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content text-center">
+                    <div class="modal-body">
+                        <h5 class="modal-title mb-3" id="successModalLabel">Registrazione completata</h5>
+                        <p>La tua registrazione è andata a buon fine.</p>
+                        <button type="button" class="btn btn-primary mt-3" data-bs-dismiss="modal">OK</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./dist/login/app.js"></script>
+</body>
+
+</html>
